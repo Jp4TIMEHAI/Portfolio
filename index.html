@@ -21,6 +21,7 @@
 </head>
 
 <body>
+    <canvas id="particles-canvas"></canvas>
     <!-- Navbar -->
     <nav class="navbar">
         <div class="container nav-content">
@@ -74,8 +75,8 @@
                 <!-- Helper for visual balance on desktop -->
                 <div style="flex: 1; display: flex; justify-content: center; min-width: 300px; padding: 2rem;">
                     <!-- Visual representation of cloud console -->
-                    <div style="background: var(--surface-color); padding: 2rem; border-radius: 1rem; border: 1px solid rgba(255,255,255,0.1); width: 100%; max-width: 400px; transform: rotate(-3deg); box-shadow: 0 20px 50px rgba(0,0,0,0.3);"
-                        class="animate-on-scroll">
+                    <div class="floating-console animate-on-scroll"
+                        style="background: var(--surface-color); padding: 2rem; border-radius: 1rem; border: 1px solid rgba(255,255,255,0.1); width: 100%; max-width: 400px; transform: rotate(-3deg); box-shadow: 0 20px 50px rgba(0,0,0,0.3);">
                         <div style="font-family: monospace; font-size: 0.875rem; color: var(--text-secondary);">
                             <div style="margin-bottom: 1rem; color: #4ade80;">$ ./init_cloud_infrastructure.sh</div>
                             <div style="margin-bottom: 0.5rem;">Loading modules...</div>
@@ -99,11 +100,24 @@
                     </div>
                 </div>
             </div>
+
+            <div class="scroll-indicator"
+                onclick="document.getElementById('about').scrollIntoView({behavior: 'smooth'})">
+                <span>Scroll Down</span>
+                <i data-lucide="chevron-down"></i>
+            </div>
         </div>
     </section>
 
     <!-- About Section -->
-    <section id="about" style="background: rgba(30, 41, 59, 0.3);">
+    <section id="about" style="background: rgba(30, 41, 59, 0.3); position: relative; overflow: hidden;">
+        <div class="decoration-orb orb-blue" style="top: 10%; left: -5%;"></div>
+        <!-- Decoration Icons -->
+        <i data-lucide="server"
+            style="position: absolute; top: 15%; right: 10%; width: 120px; height: 120px; color: rgba(255,255,255,0.03); transform: rotate(15deg);"></i>
+        <i data-lucide="database"
+            style="position: absolute; bottom: 10%; left: 5%; width: 150px; height: 150px; color: rgba(6,182,212,0.05); transform: rotate(-15deg);"></i>
+
         <div class="container animate-on-scroll">
             <div class="section-title-wrapper">
                 <h2>About Me</h2>
@@ -170,7 +184,12 @@
     </section>
 
     <!-- Skills Section -->
-    <section id="skills">
+    <section id="skills" style="position: relative; overflow: hidden;">
+        <div class="decoration-orb orb-purple" style="bottom: 10%; right: -5%;"></div>
+        <!-- Decoration Icons -->
+        <i data-lucide="code"
+            style="position: absolute; top: 10%; left: 50%; width: 200px; height: 200px; color: rgba(168, 85, 247, 0.03); transform: translateX(-50%);"></i>
+
         <div class="container animate-on-scroll">
             <div class="section-title-wrapper">
                 <h2>Technical Arsenal</h2>
@@ -279,7 +298,8 @@
     </section>
 
     <!-- Experience Section -->
-    <section id="experience" style="background: rgba(30, 41, 59, 0.3);">
+    <section id="experience" style="background: rgba(30, 41, 59, 0.3); position: relative; overflow: hidden;">
+        <div class="decoration-orb orb-green" style="top: 20%; right: 10%;"></div>
         <div class="container animate-on-scroll">
             <div class="section-title-wrapper">
                 <h2>Experience</h2>
@@ -334,7 +354,8 @@
     </section>
 
     <!-- Projects Section -->
-    <section id="projects">
+    <section id="projects" style="position: relative; overflow: hidden;">
+        <div class="decoration-orb orb-blue" style="bottom: 20%; left: 5%;"></div>
         <div class="container animate-on-scroll">
             <div class="section-title-wrapper">
                 <h2>Featured Projects</h2>
@@ -406,7 +427,17 @@
     </section>
 
     <!-- Certifications -->
-    <section id="certifications" style="background: linear-gradient(to bottom, var(--bg-color), var(--surface-color));">
+    <section id="certifications" style="background: rgba(30, 41, 59, 0.3); position: relative; overflow: hidden;">
+        <div class="decoration-orb orb-purple" style="top: 10%; left: 10%;"></div>
+
+        <!-- Floating Background Animation -->
+        <i data-lucide="shield-check"
+            style="position: absolute; top: 20%; right: 10%; width: 120px; height: 120px; color: rgba(168, 85, 247, 0.05); animation: floatOrb 8s ease-in-out infinite; transform: rotate(15deg);"></i>
+        <i data-lucide="award"
+            style="position: absolute; bottom: 15%; left: 5%; width: 150px; height: 150px; color: rgba(34, 211, 238, 0.05); animation: floatOrb 12s ease-in-out infinite reverse; transform: rotate(-10deg);"></i>
+        <i data-lucide="star"
+            style="position: absolute; top: 40%; left: 80%; width: 80px; height: 80px; color: rgba(255, 255, 255, 0.03); animation: floatOrb 15s ease-in-out infinite 2s;"></i>
+
         <div class="container animate-on-scroll">
             <div class="section-title-wrapper">
                 <h2>Certifications</h2>
@@ -414,7 +445,7 @@
             </div>
 
             <div style="max-width: 800px; margin: 0 auto;">
-                <div class="cert-card">
+                <div class="cert-card animate-on-scroll" style="transition-delay: 0.1s;">
                     <div class="cert-icon">
                         <i data-lucide="award"></i>
                     </div>
@@ -423,7 +454,7 @@
                         <p style="font-size: 0.875rem; color: var(--text-secondary);">Amazon Web Services</p>
                     </div>
                 </div>
-                <div class="cert-card">
+                <div class="cert-card animate-on-scroll" style="transition-delay: 0.2s;">
                     <div class="cert-icon">
                         <i data-lucide="award"></i>
                     </div>
@@ -433,7 +464,7 @@
                         <p style="font-size: 0.875rem; color: var(--text-secondary);">Oracle</p>
                     </div>
                 </div>
-                <div class="cert-card">
+                <div class="cert-card animate-on-scroll" style="transition-delay: 0.3s;">
                     <div class="cert-icon">
                         <i data-lucide="award"></i>
                     </div>

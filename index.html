@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jaideep Singh Bindra | Portfolio</title>
+    <meta name="description"
+        content="Portfolio of Jaideep Singh Bindra - Cloud Computing Specialist & Computer Science Student">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container nav-content">
+            <div class="logo">
+                <span class="text-gradient" onclick="document.getElementById('hero').scrollIntoView()">JSB.</span>
+            </div>
+            <div class="nav-links">
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#experience">Experience</a>
+                <a href="#projects">Projects</a>
+                <a href="#certifications">Certifications</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="container">
+            <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap;">
+                <div style="flex: 1; min-width: 300px;">
+                    <div class="badge animate-on-scroll">
+                        <i data-lucide="terminal" style="width: 16px; height: 16px;"></i>
+                        Cloud Computing Specialist
+                    </div>
+                    <h1 class="animate-on-scroll">Hi, I'm <br><span class="text-gradient">Jaideep Singh Bindra</span>
+                    </h1>
+                    <p class="animate-on-scroll">
+                        Final-year Computer Science student specializing in <strong style="color: white;">Cloud
+                            Architecture</strong> and <strong style="color: white;">Infrastructure Automation</strong>.
+                        AWS & Oracle Certified professional with a passion for building secure, scalable systems.
+                    </p>
+
+                    <div class="animate-on-scroll">
+                        <a href="#contact" class="btn btn-primary">Get in Touch</a>
+                        <a href="#projects" class="btn btn-secondary">View Work</a>
+                    </div>
+
+                    <div style="margin-top: 3rem; display: flex; gap: 1.5rem; color: var(--text-secondary);"
+                        class="animate-on-scroll">
+                        <div style="display: flex; align-items: center; gap: 0.5rem;">
+                            <i data-lucide="map-pin" style="width: 18px;"></i> Delhi, India
+                        </div>
+                        <div style="display: flex; align-items: center; gap: 0.5rem;">
+                            <i data-lucide="globe" style="width: 18px;"></i> Open to Work
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Helper for visual balance on desktop -->
+                <div style="flex: 1; display: flex; justify-content: center; min-width: 300px; padding: 2rem;">
+                    <!-- Visual representation of cloud console -->
+                    <div style="background: var(--surface-color); padding: 2rem; border-radius: 1rem; border: 1px solid rgba(255,255,255,0.1); width: 100%; max-width: 400px; transform: rotate(-3deg); box-shadow: 0 20px 50px rgba(0,0,0,0.3);"
+                        class="animate-on-scroll">
+                        <div style="font-family: monospace; font-size: 0.875rem; color: var(--text-secondary);">
+                            <div style="margin-bottom: 1rem; color: #4ade80;">$ ./init_cloud_infrastructure.sh</div>
+                            <div style="margin-bottom: 0.5rem;">Loading modules...</div>
+                            <div style="margin-bottom: 0.5rem; display: flex; align-items: center; gap: 0.5rem;"><i
+                                    data-lucide="cloud" style="width: 14px; color: var(--accent-glow);"></i> AWS
+                                Services... <span style="color: #4ade80; margin-left: auto;">OK</span></div>
+                            <div style="margin-bottom: 0.5rem; display: flex; align-items: center; gap: 0.5rem;"><i
+                                    data-lucide="database" style="width: 14px; color: #f97316;"></i> Oracle Cloud...
+                                <span style="color: #4ade80; margin-left: auto;">OK</span>
+                            </div>
+                            <div style="margin-bottom: 0.5rem; display: flex; align-items: center; gap: 0.5rem;"><i
+                                    data-lucide="shield" style="width: 14px; color: #ef4444;"></i> Network Security...
+                                <span style="color: #4ade80; margin-left: auto;">OK</span>
+                            </div>
+                            <div style="margin-bottom: 0.5rem; display: flex; align-items: center; gap: 0.5rem;"><i
+                                    data-lucide="server" style="width: 14px; color: #a855f7;"></i> K8s Cluster... <span
+                                    style="color: #4ade80; margin-left: auto;">Ready</span></div>
+                            <div style="margin-top: 1rem; color: var(--accent-glow);">&gt; <span class="blink">_</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" style="background: rgba(30, 41, 59, 0.3);">
+        <div class="container animate-on-scroll">
+            <div class="section-title-wrapper">
+                <h2>About Me</h2>
+                <div class="divider"></div>
+            </div>
+
+            <div class="grid grid-2" style="gap: 4rem; align-items: center;">
+                <div>
+                    <p style="color: var(--text-secondary); margin-bottom: 1.5rem;">
+                        I am a final-year B.Tech Computer Science student at Amity University with a specialized focus
+                        on <strong style="color: var(--accent-glow);">Cloud Computing</strong>. My academic journey is
+                        backed by hands-on experience and professional certifications from AWS and Oracle.
+                    </p>
+                    <p style="color: var(--text-secondary);">
+                        I possess strong foundations in <strong style="color: white;">Linux Administration</strong>,
+                        <strong style="color: white;">Network Security</strong>, and <strong
+                            style="color: white;">Infrastructure Automation</strong>. I pride myself on my ability to
+                        diagnose complex technical issues, script efficient solutions using Python and Bash, and
+                        maintain high-quality documentation.
+                    </p>
+
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 2rem;">
+                        <div
+                            style="background: var(--bg-color); padding: 1rem; border-radius: 0.5rem; border: 1px solid var(--surface-hover);">
+                            <h3 style="font-size: 1.5rem; margin-bottom: 0;">7.83</h3>
+                            <p style="font-size: 0.875rem; color: var(--text-secondary);">CGPA (Honors)</p>
+                        </div>
+                        <div
+                            style="background: var(--bg-color); padding: 1rem; border-radius: 0.5rem; border: 1px solid var(--surface-hover);">
+                            <h3 style="font-size: 1.5rem; margin-bottom: 0;">3+</h3>
+                            <p style="font-size: 0.875rem; color: var(--text-secondary);">Major Certifications</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="grid" style="grid-template-columns: 1fr 1fr; gap: 1rem;">
+                    <div class="card" style="text-align: center;">
+                        <i data-lucide="cloud" class="section-icon"
+                            style="width: 32px; height: 32px; display: block; margin: 0 auto 1rem;"></i>
+                        <h4>Cloud Arch</h4>
+                        <p style="font-size: 0.875rem; color: var(--text-secondary);">AWS & OCI</p>
+                    </div>
+                    <div class="card" style="text-align: center;">
+                        <i data-lucide="terminal" class="section-icon"
+                            style="width: 32px; height: 32px; display: block; margin: 0 auto 1rem;"></i>
+                        <h4>Linux Admin</h4>
+                        <p style="font-size: 0.875rem; color: var(--text-secondary);">RHEL & Ubuntu</p>
+                    </div>
+                    <div class="card" style="text-align: center;">
+                        <i data-lucide="shield" class="section-icon"
+                            style="width: 32px; height: 32px; display: block; margin: 0 auto 1rem;"></i>
+                        <h4>Security</h4>
+                        <p style="font-size: 0.875rem; color: var(--text-secondary);">SSL/TLS & Firewalls</p>
+                    </div>
+                    <div class="card" style="text-align: center;">
+                        <i data-lucide="code" class="section-icon"
+                            style="width: 32px; height: 32px; display: block; margin: 0 auto 1rem;"></i>
+                        <h4>Automation</h4>
+                        <p style="font-size: 0.875rem; color: var(--text-secondary);">Python & Bash</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <div class="container animate-on-scroll">
+            <div class="section-title-wrapper">
+                <h2>Technical Arsenal</h2>
+                <div class="divider"></div>
+                <p style="color: var(--text-secondary); margin-top: 1rem;">Tools and technologies I work with</p>
+            </div>
+
+            <div class="grid grid-3">
+                <!-- Cloud & Infra -->
+                <div class="card">
+                    <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem;">
+                        <div
+                            style="background: rgba(6, 182, 212, 0.1); padding: 0.5rem; border-radius: 0.5rem; color: var(--accent-glow);">
+                            <i data-lucide="cloud"></i>
+                        </div>
+                        <h3>Cloud & Infra</h3>
+                    </div>
+                    <div>
+                        <span class="skill-tag">AWS (EC2, S3, Lambda)</span>
+                        <span class="skill-tag">Oracle Cloud (OCI)</span>
+                        <span class="skill-tag">Docker</span>
+                        <span class="skill-tag">Kubernetes</span>
+                        <span class="skill-tag">CI/CD Pipelines</span>
+                        <span class="skill-tag">ELB & EBS</span>
+                    </div>
+                </div>
+
+                <!-- System Admin -->
+                <div class="card">
+                    <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem;">
+                        <div
+                            style="background: rgba(59, 130, 246, 0.1); padding: 0.5rem; border-radius: 0.5rem; color: #60a5fa;">
+                            <i data-lucide="terminal"></i>
+                        </div>
+                        <h3>System Admin</h3>
+                    </div>
+                    <div>
+                        <span class="skill-tag">Linux (RHEL/Ubuntu)</span>
+                        <span class="skill-tag">Bash Scripting</span>
+                        <span class="skill-tag">User Management</span>
+                        <span class="skill-tag">Cronjobs</span>
+                        <span class="skill-tag">Disk Partitioning</span>
+                        <span class="skill-tag">Process Mgmt</span>
+                    </div>
+                </div>
+
+                <!-- Network Security -->
+                <div class="card">
+                    <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem;">
+                        <div
+                            style="background: rgba(168, 85, 247, 0.1); padding: 0.5rem; border-radius: 0.5rem; color: #c084fc;">
+                            <i data-lucide="shield"></i>
+                        </div>
+                        <h3>Network Security</h3>
+                    </div>
+                    <div>
+                        <span class="skill-tag">SSL/TLS</span>
+                        <span class="skill-tag">DNS & DHCP</span>
+                        <span class="skill-tag">SSH</span>
+                        <span class="skill-tag">Firewalls</span>
+                        <span class="skill-tag">PKI Concepts</span>
+                        <span class="skill-tag">TCP/IP</span>
+                        <span class="skill-tag">Encryption</span>
+                    </div>
+                </div>
+
+                <!-- Programming -->
+                <div class="card">
+                    <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem;">
+                        <div
+                            style="background: rgba(34, 197, 94, 0.1); padding: 0.5rem; border-radius: 0.5rem; color: #4ade80;">
+                            <i data-lucide="code"></i>
+                        </div>
+                        <h3>Programming</h3>
+                    </div>
+                    <div>
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">C++</span>
+                        <span class="skill-tag">Java</span>
+                        <span class="skill-tag">HTML/CSS</span>
+                        <span class="skill-tag">SQL</span>
+                        <span class="skill-tag">Automation Scripts</span>
+                    </div>
+                </div>
+
+                <!-- Tools -->
+                <div class="card">
+                    <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem;">
+                        <div
+                            style="background: rgba(249, 115, 22, 0.1); padding: 0.5rem; border-radius: 0.5rem; color: #fb923c;">
+                            <i data-lucide="briefcase"></i>
+                        </div>
+                        <h3>Tools & Others</h3>
+                    </div>
+                    <div>
+                        <span class="skill-tag">Git/GitHub</span>
+                        <span class="skill-tag">Jira</span>
+                        <span class="skill-tag">PowerBI</span>
+                        <span class="skill-tag">PostgreSQL</span>
+                        <span class="skill-tag">MySQL</span>
+                        <span class="skill-tag">Documentation</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" style="background: rgba(30, 41, 59, 0.3);">
+        <div class="container animate-on-scroll">
+            <div class="section-title-wrapper">
+                <h2>Experience</h2>
+                <div class="divider"></div>
+            </div>
+
+            <div style="max-width: 800px; margin: 0 auto;">
+                <!-- Job 1 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div
+                        style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; margin-bottom: 0.5rem;">
+                        <h3 class="text-xl font-bold">Data Analyst Intern</h3>
+                        <span class="date-badge">May 2025 - July 2025</span>
+                    </div>
+                    <div
+                        style="display: flex; align-items: center; gap: 0.5rem; color: var(--text-secondary); margin-bottom: 1rem;">
+                        <i data-lucide="briefcase" style="width: 14px;"></i>
+                        <span>Edulyt</span> • <span>Remote</span>
+                    </div>
+                    <ul style="list-style-type: disc; padding-left: 1rem; color: var(--text-secondary);">
+                        <li>Optimized data integrity checks and reporting workflows, ensuring accuracy across multiple
+                            platforms.</li>
+                        <li>Designed and maintained dynamic dashboards using PowerBI for real-time KPI monitoring.</li>
+                        <li>Translated complex technical data into actionable insights to support management
+                            decision-making.</li>
+                    </ul>
+                </div>
+
+                <!-- Job 2 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div
+                        style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; margin-bottom: 0.5rem;">
+                        <h3 class="text-xl font-bold">Project Intern</h3>
+                        <span class="date-badge">Jan 2025</span>
+                    </div>
+                    <div
+                        style="display: flex; align-items: center; gap: 0.5rem; color: var(--text-secondary); margin-bottom: 1rem;">
+                        <i data-lucide="briefcase" style="width: 14px;"></i>
+                        <span>Open Health Systems Laboratory (OHSL)</span> • <span>Remote</span>
+                    </div>
+                    <ul style="list-style-type: disc; padding-left: 1rem; color: var(--text-secondary);">
+                        <li>Facilitated project coordination and planning, ensuring deliverables met strict timelines.
+                        </li>
+                        <li>Authored comprehensive technical documentation aligning with industry best practices.</li>
+                        <li>Identified potential project risks and implemented mitigation strategies proactively.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <div class="container animate-on-scroll">
+            <div class="section-title-wrapper">
+                <h2>Featured Projects</h2>
+                <div class="divider"></div>
+            </div>
+
+            <div class="grid grid-2">
+                <!-- Project 1 -->
+                <div class="card">
+                    <div
+                        style="display: flex; justify-content: space-between; align-items: start; margin-bottom: 1rem;">
+                        <div>
+                            <span
+                                style="font-size: 0.75rem; color: var(--accent-glow); text-transform: uppercase; letter-spacing: 0.05em; font-weight: 700;">AI
+                                & Web App</span>
+                            <h3 style="margin-top: 0.25rem;">Legal Ease</h3>
+                        </div>
+                        <div style="background: var(--surface-hover); padding: 0.5rem; border-radius: 0.5rem;">
+                            <i data-lucide="cpu" style="color: white; width: 20px;"></i>
+                        </div>
+                    </div>
+                    <p style="color: var(--text-secondary); margin-bottom: 1.5rem;">
+                        A RAG-based Legal Analysis Chatbot. Engineered a Generative AI pipeline to process over 10,000
+                        legal documents. Developed a document chunking system that improved retrieval accuracy by 35%.
+                    </p>
+                    <div style="margin-bottom: 1.5rem;">
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">LLMs</span>
+                        <span class="skill-tag">Vector DB</span>
+                        <span class="skill-tag">RAG</span>
+                    </div>
+                    <div <div
+                        style="padding-top: 1rem; border-top: 1px solid rgba(255,255,255,0.1); display: flex; justify-content: space-between; align-items: center; font-size: 0.875rem;">
+                        <span style="color: var(--text-secondary);">Jan 2025</span>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="card">
+                    <div
+                        style="display: flex; justify-content: space-between; align-items: start; margin-bottom: 1rem;">
+                        <div>
+                            <span
+                                style="font-size: 0.75rem; color: var(--accent-glow); text-transform: uppercase; letter-spacing: 0.05em; font-weight: 700;">Computer
+                                Vision</span>
+                            <h3 style="margin-top: 0.25rem;">Drowsiness Detector</h3>
+                        </div>
+                        <div style="background: var(--surface-hover); padding: 0.5rem; border-radius: 0.5rem;">
+                            <i data-lucide="award" style="color: white; width: 20px;"></i>
+                        </div>
+                    </div>
+                    <p style="color: var(--text-secondary); margin-bottom: 1.5rem;">
+                        Real-Time Driver Drowsiness Detection System. Designed a high-performance system using Python &
+                        OpenCV. Trained custom ML models on 3,000+ images with 92% accuracy and 0.8s latency.
+                    </p>
+                    <div style="margin-bottom: 1.5rem;">
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">OpenCV</span>
+                        <span class="skill-tag">Dlib</span>
+                        <span class="skill-tag">ML</span>
+                    </div>
+                    <div <div
+                        style="padding-top: 1rem; border-top: 1px solid rgba(255,255,255,0.1); display: flex; justify-content: space-between; align-items: center; font-size: 0.875rem;">
+                        <span style="color: var(--text-secondary);">2024</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications -->
+    <section id="certifications" style="background: linear-gradient(to bottom, var(--bg-color), var(--surface-color));">
+        <div class="container animate-on-scroll">
+            <div class="section-title-wrapper">
+                <h2>Certifications</h2>
+                <div class="divider"></div>
+            </div>
+
+            <div style="max-width: 800px; margin: 0 auto;">
+                <div class="cert-card">
+                    <div class="cert-icon">
+                        <i data-lucide="award"></i>
+                    </div>
+                    <div>
+                        <h3 style="font-size: 1.1rem; margin-bottom: 0.25rem;">AWS Certified Cloud Practitioner</h3>
+                        <p style="font-size: 0.875rem; color: var(--text-secondary);">Amazon Web Services</p>
+                    </div>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-icon">
+                        <i data-lucide="award"></i>
+                    </div>
+                    <div>
+                        <h3 style="font-size: 1.1rem; margin-bottom: 0.25rem;">Oracle Certified Cloud Architect
+                            Associate</h3>
+                        <p style="font-size: 0.875rem; color: var(--text-secondary);">Oracle</p>
+                    </div>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-icon">
+                        <i data-lucide="award"></i>
+                    </div>
+                    <div>
+                        <h3 style="font-size: 1.1rem; margin-bottom: 0.25rem;">Oracle Certified Cloud Foundation
+                            Associate</h3>
+                        <p style="font-size: 0.875rem; color: var(--text-secondary);">Oracle</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="container animate-on-scroll">
+            <div class="section-title-wrapper">
+                <h2>Let's Connect</h2>
+                <div class="divider"></div>
+                <p
+                    style="color: var(--text-secondary); margin-top: 1.5rem; max-width: 600px; margin-left: auto; margin-right: auto;">
+                    I'm currently looking for new opportunities in Cloud Engineering and DevOps.
+                    Whether you have a question or just want to say hi, I'll try my best to get back to you!
+                </p>
+            </div>
+
+            <div class="grid grid-2" style="max-width: 900px; margin: 0 auto;">
+                <a href="mailto:jaideepbindra0707@gmail.com" class="contact-item">
+                    <i data-lucide="mail" class="section-icon"
+                        style="width: 32px; height: 32px; display: block; margin: 0 auto 1rem;"></i>
+                    <h3>Email</h3>
+                    <p style="font-size: 0.875rem; color: var(--text-secondary); word-break: break-all;">
+                        jaideepbindra0707@gmail.com</p>
+                </a>
+
+                <a href="tel:+919311530570" class="contact-item">
+                    <i data-lucide="phone" class="section-icon"
+                        style="width: 32px; height: 32px; display: block; margin: 0 auto 1rem; color: #4ade80;"></i>
+                    <h3>Phone</h3>
+                    <p style="font-size: 0.875rem; color: var(--text-secondary);">+91 93115 30570</p>
+                </a>
+
+                <a href="https://linkedin.com/in/jaideep-singh-611b8124b" target="_blank" class="contact-item">
+                    <i data-lucide="linkedin" class="section-icon"
+                        style="width: 32px; height: 32px; display: block; margin: 0 auto 1rem; color: #3b82f6;"></i>
+                    <h3>LinkedIn</h3>
+                    <p style="font-size: 0.875rem; color: var(--text-secondary);">Connect with me</p>
+                </a>
+
+                <a href="https://wa.me/919311530570" target="_blank" class="contact-item">
+                    <i data-lucide="message-circle" class="section-icon"
+                        style="width: 32px; height: 32px; display: block; margin: 0 auto 1rem; color: #25D366;"></i>
+                    <h3>WhatsApp</h3>
+                    <p style="font-size: 0.875rem; color: var(--text-secondary);">+91 93115 30570</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer
+        style="padding: 2rem 0; text-align: center; border-top: 1px solid rgba(148, 163, 184, 0.1); color: var(--text-secondary); font-size: 0.875rem;">
+        <div class="container">
+            <p>&copy; 2026 Jaideep Singh Bindra</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>
